@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>新闻动态 - 蔺庆海</title>
+  <meta name="author" content="蔺庆海 (Qinghai Lin)">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="蔺庆海（Qinghai Lin）的新闻动态。">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="新闻动态 - 蔺庆海">
+  <meta property="og:description" content="蔺庆海（Qinghai Lin）的新闻动态。">
+  <meta property="og:image" content="figures/me.jpg">
+  <meta property="og:url" content="https://ll20070528.github.io/news.html">
+  <meta property="og:type" content="profile">
+
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="shared-styles.css">
+  <link rel="icon" type="image/png" href="figures/logo.png">
+
+  <style>
+    .page-title { font-size: 24px; font-weight: 700; color: #1a1a1a; margin-bottom: 24px; text-align: left; }
+    .news-list { list-style: none !important; padding-left: 0 !important; margin: 0 !important; }
+    .news-list li { display: flex; color: #374151; line-height: 1.7; margin-bottom: 6px !important; }
+    .news-date { font-weight: 600; color: #1a1a1a; width: 76px; flex-shrink: 0; }
+    [data-theme="dark"] .page-title { color: var(--text-color); }
+    [data-theme="dark"] .news-list li { color: var(--text-color); }
+    [data-theme="dark"] .news-date { color: var(--text-color); }
+    @media screen and (max-width: 768px) {
+      .news-list li { flex-direction: column; gap: 2px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-nav"></div>
+
+  <main id="main-content" class="about-page page-shell">
+    <h1 class="page-title">新闻动态</h1>
+
+    <ul id="news-list" class="news-list">
+      <!-- 由 main.js 渲染 -->
+    </ul>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="site-shell.js"></script>
+  <script src="utils.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

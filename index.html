@@ -1,0 +1,182 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>蔺庆海 · Qinghai Lin | 山东交通学院</title>
+  <meta name="author" content="蔺庆海 (Qinghai Lin)">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="蔺庆海（Qinghai Lin），山东交通学院副教授、硕士生导师、智慧交通系副主任。研究方向：智能交通系统、交通控制与仿真、智能网联与车路协同、交通大数据分析。">
+  <meta name="keywords" content="蔺庆海, Qinghai Lin, 山东交通学院, 智能交通系统, 交通控制, 车路协同">
+  <meta name="robots" content="index, follow">
+
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="shared-styles.css">
+  <link rel="icon" type="image/png" href="figures/logo.png">
+
+  <style>
+    .profile-section {
+      display: flex;
+      align-items: flex-start;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    .profile-text { flex: 1; }
+    .profile-text .name { font-size: 28px; font-weight: 700; color: #1a1a1a; margin-bottom: 2px; }
+    .profile-text .pronunciation { font-size: 13px; color: #9ca3af; margin-bottom: 16px; }
+    .profile-text .bio { font-size: 16px; color: #374151; line-height: 1.8; margin-bottom: 12px; text-align: justify; }
+    .profile-text .bio strong { color: #1a1a1a; }
+    .profile-photo { flex-shrink: 0; width: 160px; height: 160px; margin-top: 8px; border: 1px solid #e5e7eb; }
+
+    .homepage-section { margin-bottom: 28px; }
+    .homepage-section h2 {
+      font-size: 16px; font-weight: 600; color: #1a1a1a; text-transform: uppercase;
+      letter-spacing: 0.06em; margin-bottom: 12px; padding-bottom: 4px; border-bottom: 1px solid #e5e7eb;
+    }
+
+    .plain-list { list-style: disc !important; list-style-type: disc !important; padding-left: 20px !important; margin: 0 !important; }
+    .plain-list li { color: #374151; line-height: 1.7; margin-bottom: 4px !important; }
+    .plain-list li p { margin: 0 !important; padding: 0 !important; }
+
+    .timeline-list { list-style: none !important; padding-left: 0 !important; margin: 0 !important; }
+    .timeline-list li { display: flex; justify-content: space-between; gap: 16px; line-height: 1.7; margin-bottom: 8px !important; color: #374151; }
+    .timeline-list .tl-main { flex: 1; }
+    .timeline-list .tl-title { font-weight: 600; color: #1a1a1a; }
+    .timeline-list .tl-sub { color: #6b7280; font-size: 14px; }
+    .timeline-list .tl-period { color: #9ca3af; font-size: 14px; white-space: nowrap; }
+
+    [data-theme="dark"] .profile-text .name, [data-theme="dark"] .profile-text .bio strong,
+    [data-theme="dark"] .timeline-list .tl-title { color: var(--text-color); }
+    [data-theme="dark"] .profile-text .bio, [data-theme="dark"] .plain-list li,
+    [data-theme="dark"] .timeline-list li { color: var(--text-color); }
+    [data-theme="dark"] .homepage-section h2 { color: var(--text-color); border-bottom-color: #374151; }
+    [data-theme="dark"] .timeline-list .tl-sub, [data-theme="dark"] .timeline-list .tl-period { color: #888; }
+
+    @media screen and (max-width: 768px) {
+      .profile-section { flex-direction: column-reverse; align-items: center; gap: 16px; }
+      .profile-text .name, .profile-text .pronunciation { text-align: center; }
+      .profile-photo { margin-top: 0; }
+      .timeline-list li { flex-direction: column; gap: 2px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-nav"></div>
+
+  <main id="main-content" class="homepage page-shell">
+
+    <!-- 个人简介 -->
+    <div class="profile-section">
+      <div class="profile-text">
+        <div class="name">蔺庆海</div>
+        <div class="pronunciation">Qinghai Lin · 工学博士 · 副教授 · 硕士生导师</div>
+        <p class="bio">
+          蔺庆海，1993年7月，工学博士，博士毕业于中山大学，现任山东交通学院副教授、硕士生导师、智慧交通系副主任，入选山东省青年科技人才托举工程。
+        </p>
+        <p class="bio">
+          近年来，主要从事智能交通系统、交通控制与仿真、智能网联与车路协同、交通大数据分析与应用等领域研究。截至目前，主持国家自然科学基金项目1项，山东省自然科学基金项目1项；主研参与国家自然科学基金项目2项、山东省自然科学基金创新发展联合基金项目1项；主持/参与政府或企业委托横向项目10余项。以第一/通讯作者发表SCI/EI论文20余篇，其中包含IEEE T-ITS和中国公路学报等交通领域顶级期刊；授权国家发明专利5件。受邀在美国交通运输研究委员会年会（TRB）、香港运输与交通工程国际会议（HKSTS）、COTA国际交通科技年会（CICTP）、中国智能交通年会等国际国内主流会议上做报告多次。
+        </p>
+      </div>
+      <img class="profile-photo" alt="蔺庆海" src="figures/me.jpg" loading="eager" width="160" height="160">
+    </div>
+
+    <!-- 研究方向 -->
+    <div class="homepage-section">
+      <h2>研究方向</h2>
+      <ul id="research-directions-list" class="plain-list">
+        <!-- Populated by main.js -->
+      </ul>
+    </div>
+
+    <!-- 主讲课程 -->
+    <div class="homepage-section">
+      <h2>主讲课程</h2>
+      <ul id="teaching-list" class="plain-list">
+        <!-- Populated by main.js -->
+      </ul>
+    </div>
+
+    <!-- 工作经历 -->
+    <div class="homepage-section">
+      <h2>工作经历</h2>
+      <ul class="timeline-list">
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">山东交通学院</span>
+            <span class="tl-sub"> · 交通与物流工程学院 · 副教授</span>
+          </span>
+          <span class="tl-period">2025.12 - 至今</span>
+        </li>
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">山东交通学院</span>
+            <span class="tl-sub"> · 交通与物流工程学院 · 学术副教授</span>
+          </span>
+          <span class="tl-period">2025.04 - 2025.12</span>
+        </li>
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">山东交通学院</span>
+            <span class="tl-sub"> · 交通与物流工程学院 · 讲师</span>
+          </span>
+          <span class="tl-period">2024.04 - 2025.04</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 教育经历 -->
+    <div class="homepage-section">
+      <h2>教育经历</h2>
+      <ul class="timeline-list">
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">中山大学</span>
+            <span class="tl-sub"> · 计算机科学与技术（智能交通工程）专业 · 博士</span>
+          </span>
+          <span class="tl-period">2019.09 - 2023.12</span>
+        </li>
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">University of Nevada, Reno</span>
+            <span class="tl-sub"> · Civil and Environmental Engineering · 访学</span>
+          </span>
+          <span class="tl-period">2017.12 - 2018.03</span>
+        </li>
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">重庆交通大学</span>
+            <span class="tl-sub"> · 交通运输工程专业 · 硕士</span>
+          </span>
+          <span class="tl-period">2016.09 - 2019.06</span>
+        </li>
+        <li>
+          <span class="tl-main">
+            <span class="tl-title">山东交通学院</span>
+            <span class="tl-sub"> · 交通工程专业 · 学士</span>
+          </span>
+          <span class="tl-period">2012.09 - 2016.06</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 联系方式 -->
+    <div class="homepage-section">
+      <h2>联系方式</h2>
+      <ul class="plain-list">
+        <li>邮箱：<a href="mailto:linqinghai@sdjtu.edu.cn" style="color: var(--primary-color); text-decoration: none;">linqinghai@sdjtu.edu.cn</a>；<a href="mailto:higher_lin@foxmail.com" style="color: var(--primary-color); text-decoration: none;">higher_lin@foxmail.com</a></li>
+      </ul>
+    </div>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="site-shell.js"></script>
+  <script src="utils.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
